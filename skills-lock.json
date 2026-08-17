@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "skills": {
+    "derisk": {
+      "source": "Rajat-Goyal/overclock",
+      "sourceType": "github",
+      "skillPath": "skills/derisk/SKILL.md",
+      "computedHash": "8575401738655113a5a7b4ae2e629327311080a31b41db11808127412e06fd54"
+    },
+    "slice": {
+      "source": "Rajat-Goyal/overclock",
+      "sourceType": "github",
+      "skillPath": "skills/slice/SKILL.md",
+      "computedHash": "493d384ef6edddbfe3512a5fbcd78820726159a58904d72cf5585f46b1e6f752"
+    },
+    "spike": {
+      "source": "Rajat-Goyal/overclock",
+      "sourceType": "github",
+      "skillPath": "skills/spike/SKILL.md",
+      "computedHash": "623ee2e933e0dcd7ffce2886b9ad7720576485c865bfb35951127a5d5e72b3c6"
+    },
+    "squad-decompose": {
+      "source": "Rajat-Goyal/overclock",
+      "sourceType": "github",
+      "skillPath": "skills/squad-decompose/SKILL.md",
+      "computedHash": "05cfc922cb032012996d2efeaac4eb0dba7bf2301b2552f2367a7328c05136b3"
+    },
+    "squad-execute": {
+      "source": "Rajat-Goyal/overclock",
+      "sourceType": "github",
+      "skillPath": "skills/squad-execute/SKILL.md",
+      "computedHash": "fbd9509da71487aa202fabde4a6d300a1137a5e5e37bfc427ac8de6aec88c2b7"
+    },
+    "use-railway": {
+      "source": "railwayapp/railway-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/railway/skills/use-railway/SKILL.md",
+      "computedHash": "fa983e3ca55d1b3ef80f897f0aaacd2c51e17c4d5ec8e7e3a2af55b59ee09d37"
+    }
+  }
+}
