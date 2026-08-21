@@ -1,0 +1,47 @@
+{
+  "name": "shiori-simplified",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "postbuild": "node scripts/prepare-standalone.mjs",
+    "start": "node scripts/start.mjs",
+    "check": "tsc --noEmit && eslint .",
+    "smoke": "node scripts/smoke.mjs",
+    "try": "node scripts/try-agent.mjs",
+    "webhook": "node --env-file=.env.local scripts/set-webhook.mjs",
+    "db:push": "supabase db push",
+    "dashboard:password": "node scripts/set-dashboard-password.mjs"
+  },
+  "engines": {
+    "node": ">=24.7.0"
+  },
+  "dependencies": {
+    "@langfuse/client": "^5.9.1",
+    "@langfuse/otel": "^5.9.1",
+    "@langfuse/tracing": "^5.9.1",
+    "@openai/agents": "^0.14.1",
+    "@opentelemetry/sdk-node": "^0.221.0",
+    "@opentelemetry/sdk-trace-node": "^2.10.0",
+    "next": "16.2.12",
+    "pg": "^8.22.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.0",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "26.1.1",
+    "@types/pg": "^8.20.0",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.2.12",
+    "postcss": "8.5.23",
+    "tailwindcss": "4.3.3",
+    "typescript": "6.0.3"
+  },
+  "description": "Conversational commitment agent over Telegram, on the OpenAI Agents SDK."
+}
