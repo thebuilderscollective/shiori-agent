@@ -25,6 +25,9 @@ export const env = {
   get model() {
     return optional("OPENAI_MODEL", "gpt-5.4-mini");
   },
+  get openaiApiBase() {
+    return optional("OPENAI_API_BASE", "https://api.mistral.ai/v1");
+  },
   /**
    * This model family defaults to `none`, which silently gives a non-reasoning response.
    * Always send it explicitly.

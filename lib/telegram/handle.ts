@@ -82,6 +82,11 @@ function flush(chatId: string): void {
     const typing = setInterval(() => void sendTyping(chatId), TYPING_INTERVAL_MS);
     void sendTyping(chatId);
     try {
+      if (text === "ping") {
+        await sendMessage(chatId, "pong");
+        return;
+      }
+
       const { reply } = await runTurn({
         chatId,
         telegramUserId: batch.telegramUserId,
@@ -91,11 +96,9 @@ function flush(chatId: string): void {
       });
       await sendMessage(chatId, reply);
     } catch (error) {
+      const detail = error instanceof Error ? error.message : String(error);
       console.error(`[chat ${chatId}] turn failed:`, error);
-      await sendMessage(
-        chatId,
-        "Something broke on my side and I couldn't finish that. Try again in a moment.",
-      ).catch(() => {});
+      await sendMessage(chatId, `LLM error: ${detail}`).catch(() => {});
     } finally {
       clearInterval(typing);
     }

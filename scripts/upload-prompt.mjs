@@ -30,7 +30,9 @@ if (!process.env.LANGFUSE_PUBLIC_KEY || !process.env.LANGFUSE_SECRET_KEY) {
   process.exit(1);
 }
 
-const langfuse = new LangfuseClient();
+const langfuse = new LangfuseClient({
+  baseUrl: process.env.OPENAI_API_BASE,
+});
 const checkOnly = process.argv.includes("--check");
 
 let current = null;
