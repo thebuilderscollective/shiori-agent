@@ -1,6 +1,7 @@
 import { run, withTrace } from "@openai/agents";
 
 import { agent } from "@/lib/agent/agent";
+import { ensureProvider } from "@/lib/agent/config";
 import { buildCalendar, type AgentContext, type AgentContextBase } from "@/lib/agent/context";
 import { buildInstructions } from "@/lib/agent/instructions";
 import { PgSession } from "@/lib/agent/session/pg";
@@ -32,6 +33,9 @@ export async function runTurn(input: {
 }): Promise<TurnResult> {
   // Idempotent; must happen in this bundle so the agent's own trace processors are ours.
   await ensureObservability();
+
+  // Configure the OpenAI-compatible provider (Mistral, OpenRouter, etc.) once per process.
+  ensureProvider();
 
   const owner = await ensureOwner(input.telegramUserId, env.ownerTimeZone, input.displayName);
   const timeZone = owner.timezone || env.ownerTimeZone;

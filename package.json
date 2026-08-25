@@ -12,7 +12,8 @@
     "try": "node scripts/try-agent.mjs",
     "webhook": "node --env-file=.env.local scripts/set-webhook.mjs",
     "db:push": "supabase db push",
-    "dashboard:password": "node scripts/set-dashboard-password.mjs"
+    "dashboard:password": "node scripts/set-dashboard-password.mjs",
+    "deploy:railway": "time node scripts/deploy.mjs"
   },
   "engines": {
     "node": ">=24.7.0"
