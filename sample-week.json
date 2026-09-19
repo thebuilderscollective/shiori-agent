@@ -1,0 +1,94 @@
+{
+  "isSampleData": true,
+  "owner": "Sample participant",
+  "week": {
+    "start": "2026-09-07",
+    "end": "2026-09-13",
+    "label": "7–13 September 2026"
+  },
+  "reportingNote": "Outcomes are self-reported by the participant.",
+  "summary": {
+    "headline": "You followed through on 4 of 7 commitments.",
+    "total": 7,
+    "done": 4,
+    "snoozed": 2,
+    "notCompleted": 1
+  },
+  "howShioriHelped": "Shiori turned broad intentions into specific definitions of done and clear check-in times, then kept them visible in one place.",
+  "possiblePattern": {
+    "label": "Inference",
+    "statement": "Commitments checked before noon may have been easier to complete.",
+    "evidence": [
+      "All 4 commitments with morning check-ins were completed.",
+      "None of the 3 commitments with later check-ins was completed this week."
+    ],
+    "caveat": "This is based on one sample week and is not a reliable behavioural conclusion."
+  },
+  "nextExperiment": {
+    "title": "Try earlier check-ins",
+    "description": "For one week, set the check-in time before noon for the three most important commitments.",
+    "durationDays": 7
+  },
+  "commitments": [
+    {
+      "id": "commitment-001",
+      "title": "Send the proposal",
+      "definitionOfDone": "Email the final proposal PDF to Maya.",
+      "checkInAt": "2026-09-07T10:00:00+05:30",
+      "outcome": "done",
+      "outcomeAt": "2026-09-07T09:42:00+05:30"
+    },
+    {
+      "id": "commitment-002",
+      "title": "Book a dental appointment",
+      "definitionOfDone": "Confirm an appointment date with the clinic.",
+      "checkInAt": "2026-09-08T11:00:00+05:30",
+      "outcome": "done",
+      "outcomeAt": "2026-09-08T10:18:00+05:30"
+    },
+    {
+      "id": "commitment-003",
+      "title": "Review workshop notes",
+      "definitionOfDone": "Read the notes and highlight three decisions.",
+      "checkInAt": "2026-09-09T18:00:00+05:30",
+      "outcome": "snoozed",
+      "snoozedTo": "2026-09-12T10:00:00+05:30"
+    },
+    {
+      "id": "commitment-004",
+      "title": "Submit expense report",
+      "definitionOfDone": "Upload all receipts and submit the report.",
+      "checkInAt": "2026-09-10T09:30:00+05:30",
+      "outcome": "done",
+      "outcomeAt": "2026-09-10T09:12:00+05:30"
+    },
+    {
+      "id": "commitment-005",
+      "title": "Call Arun",
+      "definitionOfDone": "Have a 15-minute call and agree on the next step.",
+      "checkInAt": "2026-09-11T19:00:00+05:30",
+      "outcome": "not_completed",
+      "note": "The call did not happen this week."
+    },
+    {
+      "id": "commitment-006",
+      "title": "Draft the project brief",
+      "definitionOfDone": "Write the problem, audience, and success measure in one page.",
+      "checkInAt": "2026-09-12T11:30:00+05:30",
+      "outcome": "done",
+      "outcomeAt": "2026-09-12T11:05:00+05:30"
+    },
+    {
+      "id": "commitment-007",
+      "title": "Plan meals for next week",
+      "definitionOfDone": "Choose five dinners and create a shopping list.",
+      "checkInAt": "2026-09-13T17:00:00+05:30",
+      "outcome": "snoozed",
+      "snoozedTo": "2026-09-14T09:00:00+05:30"
+    }
+  ],
+  "emptyState": {
+    "title": "Not enough data for a weekly view yet",
+    "message": "Add and complete a few commitments to see outcomes, possible patterns, and a suggested experiment."
+  }
+}
